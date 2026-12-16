@@ -68,8 +68,8 @@ router
 // ===============================
 
 // router
-//   .route("/instructor/course-analytics")
-//   .get(protect, authorize("admin"), getInstructorCourseAnalytics);
+  .route("/instructor/course-analytics")
+  .get(protect, authorize("admin"), getInstructorCourseAnalytics);
 
 router
   .route("/:id")
@@ -94,7 +94,7 @@ router
 // Lessons
 // ===============================
 
-// router.route("/:id/timeline").get(protect, getCourseTimeline);
+router.route("/:id/timeline").get(protect, getCourseTimeline);
 
 router
   .route("/:courseId/lessons")
